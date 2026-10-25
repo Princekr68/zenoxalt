@@ -9,7 +9,7 @@ Features:
    and colored bottom buttons (Blue & Green). No ugly YAML/COPY CODE boxes!
 2. Auto-Sanitized Links: Automatically strips accidental `google.com/search?q=`
    prefixes or `\` escapes from `.env` URLs so `@tech_babaengineer` and `PROOFS OF ~ @Zenoxalt_bot`
-   (`https://t.me/+bXSNHtoZjcw5Y2E1`) open directly inside Telegram!
+   (`https://t.me/+DiCWmmWT745kMWRl`) open directly inside Telegram!
 3. Private Channel Join-Request + Auto-Detection Support:
    - Tracks `chat_join_request` events & `chat_member` updates automatically.
    - As soon as a user sends a Join Request or is joined to `PROOFS OF ~ @Zenoxalt_bot`, they get
@@ -101,12 +101,12 @@ UPDATES_CHANNEL_URL = clean_tg_url(
     fallback=f"https://t.me/{UPDATES_CHANNEL_HANDLE.lstrip('@')}",
 )
 
-# Private Payment Proofs Channel (PROOFS OF ~ @Zenoxalt_bot-> https://t.me/+bXSNHtoZjcw5Y2E1)
+# Private Payment Proofs Channel (PROOFS OF ~ @Zenoxalt_bot-> https://t.me/+DiCWmmWT745kMWRl)
 PAYMENT_PROOF_CHANNEL_ID = int(os.getenv("PAYMENT_PROOF_CHANNEL_ID", "-1001234567890").strip())
 PAYMENT_PROOF_TITLE = os.getenv("PAYMENT_PROOF_TITLE", "PROOFS OF ~ @Zenoxalt_bot").strip()
 PAYMENT_PROOF_INVITE_URL = clean_tg_url(
     os.getenv("PAYMENT_PROOF_INVITE_URL", ""),
-    fallback="https://t.me/+bXSNHtoZjcw5Y2E1",
+    fallback="https://t.me/+DiCWmmWT745kMWRl",
 )
 # If true in .env, bot automatically approves incoming Join Requests to Baba Logs!
 AUTO_APPROVE_JOIN_REQUEST = os.getenv("AUTO_APPROVE_JOIN_REQUEST", "false").strip().lower() == "true"
